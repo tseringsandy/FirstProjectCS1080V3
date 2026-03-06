@@ -1,0 +1,2 @@
+Hello! My name is Tsering Wangyle and this is my website.
+This is a website that showcases some of my favorite things about films, movies and music. It has 3 linked pages that lead back to the home screen. It also has gifs, images and youtube videos with gifs and images in their own folder. All of the CSS style is in it's own folder too, with custom settings for each tag and classes. This project also uses the div tag to structure text as well.
